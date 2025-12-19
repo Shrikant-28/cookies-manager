@@ -1,0 +1,22 @@
+{
+  "name": "@shrikant/cookie-manager",
+  "version": "1.0.0",
+  "description": "Configurable TypeScript cookie manager with encryption support",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "cookies",
+    "typescript",
+    "encryption"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
